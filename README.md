@@ -1,5 +1,7 @@
 # Makrota by Tcaim
 
+![Makrota main window](main.jpg)
+
 **Advanced macro automation for Windows.**
 
 Makrota is a Windows desktop application for creating, editing, organizing, finding, and testing macros. It combines traditional keyboard and mouse automation with macro search, OCR, visual tools, and game-controller support.
@@ -52,6 +54,8 @@ Optional donations may be offered to support continued development. A donation i
 ---
 
 # Makrota by Tcaim — Русский
+
+![Главное окно Makrota](main.jpg)
 
 **Программа для автоматизации действий в Windows с помощью макросов.**
 
