@@ -1,6 +1,6 @@
 # Makrota by Tcaim
 
-![Makrota main window](main.jpg)
+<img src="main.jpg" alt="Makrota main window" width="700">
 
 **Advanced macro automation for Windows.**
 
@@ -55,7 +55,7 @@ Optional donations may be offered to support continued development. A donation i
 
 # Makrota by Tcaim — Русский
 
-![Главное окно Makrota](main.jpg)
+<img src="main.jpg" alt="Главное окно Makrota" width="700">
 
 **Программа для автоматизации действий в Windows с помощью макросов.**
 
