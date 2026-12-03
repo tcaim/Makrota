@@ -1,12 +1,18 @@
 # Makrota by Tcaim
 
-<img src="main.jpg" alt="Makrota main window" width="500">
+<p align="center">
+  <img src="Makrota_GitHub_banner_1600x500.png" alt="Makrota by Tcaim — GitHub banner" width="100%">
+</p>
 
 **Advanced macro automation for Windows.**
 
 Makrota is a Windows desktop application for creating, editing, organizing, finding, and testing macros. It combines traditional keyboard and mouse automation with macro search, OCR, visual tools, and game-controller support.
 
-[**Download Makrota**](https://github.com/tcaim/Makrota/releases) · [Report a bug](https://github.com/tcaim/Makrota/issues)
+<p align="center">
+  <a href="https://github.com/tcaim/Makrota/releases"><strong>Download Makrota</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/tcaim/Makrota/issues">Report a bug</a>
+</p>
 
 ## Features
 
@@ -54,8 +60,6 @@ Optional donations may be offered to support continued development. A donation i
 ---
 
 # Makrota by Tcaim — Русский
-
-<img src="main.jpg" alt="Главное окно Makrota" width="500">
 
 **Программа для автоматизации действий в Windows с помощью макросов.**
 
